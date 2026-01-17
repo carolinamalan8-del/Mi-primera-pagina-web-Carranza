@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Para celular -->
+    <title>Mi primera pagina web-CarranzaW</title>
+    <style>
+ body{
+            font-family: Arial, sans-serif;
+            background:#ffffff; /* fondo blanco */
+            color:#7a0c0c; /* rojo oscuro para texto */
+            margin:0;
+        }
+        header{
+            background:#c62828; /* rojo fuerte */
+            padding:20px;
+            text-align:center;
+            color:#ffffff;
+        }
+        .contenedor{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap:20px;
+            padding:20px;
+        }
+        .cuadro{
+            background:#f28b82; /* rojo claro */
+            border:2px solid #c62828;
+            border-radius:12px;
+            padding:15px;
+            color:#4a0c0c;
+        }
+        h2{
+            color:#b71c1c;
+            text-align:center;
+        }
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:10px;
+        }
+        table, th, td{
+            border:1px solid #ff7a00;
+        }
+        th, td{
+            padding:8px;
+            text-align:center;
+        }
+        img{
+            width:100%;
+            border-radius:10px;
+            margin-top:10px;
+        }
+        iframe{
+            width:100%;
+            height:200px;
+            border-radius:10px;
+        }
+        form input, form textarea{
+            width:100%;
+            margin-bottom:10px;
+            padding:8px;
+            border:none;
+        }
+        form input[type="submit"]{
+            background:#ff7a00;
+            color:#000;
+            cursor:pointer;
+        }
+        footer{
+            background:#c62828;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+            color:#ffffff;
+        }
+        .iconos{
+            text-align:center;
+        }
+        .iconos span{
+            font-size:26px;
+            margin:8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Evolución de las Motos</h1>
+    
+</header>
+
+<div class="contenedor">
+
+    <div class="cuadro">
+        <h2>Introducción</h2>
+        <p>La evolución de la motocicleta es un relato de transformación tecnológica que abarca más de 150 años. Lo que comenzó en el siglo XIX como un experimento rústico para motorizar bicicletas se ha convertido en una industria de máquinas de alta precisión que definen el transporte moderno y la cultura del ocio.</p>
+    </div>
+
+    <div class="cuadro">
+        <h2>Orígenes</h2>
+        <p>El origen de la moto se remonta al siglo XIX, con Sylvester Howard Roper creando un vehículo a vapor en 1867, pero la primera moto con motor de combustión interna fue la Daimler Reitwagen (1885) de Gottlieb Daimler y Wilhelm Maybach en Alemania, considerada la precursora moderna, aunque los hermanos Werner patentaron la primera moto de venta masiva en 1897. </p>
+    </div>
+
+    <div class="cuadro">
+        <h2>Evolución por épocas</h2>
+        <table>
+            <tr><th>Época</th><th>Cambio</th></tr>
+            <tr><td>1885-1920</td><td>Motos simples</td></tr>
+            <tr><td>1930-1950</td><td>Producción masiva</td></tr>
+            <tr><td>1960-1980</td><td>Motos deportivas</td></tr>
+            <tr><td>1990-Actualidad</td><td>Tecnología y eléctricas</td></tr>
+        </table>
+    </div>
+
+    <div class="cuadro">
+        <h2>Imágenes</h2>
+        <img src="Moto antigua.png" alt="Moto antigua">
+        <img src="Moto moderna.webp" alt="Moto moderna">
+    </div>
+
+    <div class="cuadro">
+        <h2>Video</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/UdoIyVoHac4?si=IsyfmyBL60Ua4PIT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="cuadro">
+        <h2>Formulario</h2>
+        <form>
+            <input type="text" placeholder="Nombre">
+            <input type="email" placeholder="Correo">
+            <textarea placeholder="Opinión"></textarea>
+            <input type="submit" value="Enviar">
+        </form>
+    </div>
+
+    <div class="cuadro">
+        <h2>Contacto</h2>
+        <p>✉️ carranzawill09@gmail.com</p>
+        <p>☎️ 0999999999</p>
+        <div class="iconos">
+            <span>📘</span>
+            <span>📸</span>
+          
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 - Carranza William</p>
+</footer>
+
+</body>
+</html>
